@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Generated SunCalc output
+temp_suncalc_shots/
+*.pptx
